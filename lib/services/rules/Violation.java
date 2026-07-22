@@ -1,4 +1,4 @@
-package lib.rules;
+package lib.services.rules;
 
 public class Violation {
     
